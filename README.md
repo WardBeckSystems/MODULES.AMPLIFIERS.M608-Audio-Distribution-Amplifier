@@ -16,6 +16,8 @@ Ward-Beck Systems M608, 1975|8. Wiki page: [M608 on WBSps.ca](https://wardbecksy
 
 **On the WBSps forum (2006|39 - 2014|47):** [1 topic](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [19xx - M608 - DOC - US Sales Brochure pg 25.jpg](MANUALS/19xx%20-%20M608%20-%20DOC%20-%20US%20Sales%20Brochure%20pg%2025.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
